@@ -32,7 +32,7 @@ Een korte uitleg én een overzicht van de pluspunten.
 <iframe
   id="ston-jakQk2igkq"
   width="100%"
-  height="815"
+  height="900"
   frameBorder="0"
   name="Qaller Demo"
   allowfullscreen
