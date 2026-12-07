@@ -100,4 +100,10 @@ HUGO_ENABLEGITINFO = "true"
   to = "https://www.youtube.com/watch?v=FnfKlULG3SA&feature=youtu.be"
   status = 301
   force = true
+[[redirects]]
+  from = "/ondersteuning/simmpl-instellen/qaller-demo/"
+  to = "https://qaller.stonly.com/kb/guide/nl/qaller-interactieve-demo-jakQk2igkq/Steps/6152477"
+  status = 301
+  force = true
+
 
