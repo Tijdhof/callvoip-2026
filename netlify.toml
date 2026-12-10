@@ -105,5 +105,11 @@ HUGO_ENABLEGITINFO = "true"
   to = "https://qaller.stonly.com/kb/guide/nl/qaller-interactieve-demo-jakQk2igkq/Steps/6152477"
   status = 301
   force = true
+[[redirects]]
+  from = "/qallerdemo"
+  to = "https://qaller.stonly.com/kb/guide/nl/qaller-interactieve-demo-jakQk2igkq/Steps/6152477"
+  status = 301
+  force = true
+
 
 
