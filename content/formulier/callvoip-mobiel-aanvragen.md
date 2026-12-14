@@ -137,27 +137,27 @@ Kies het abonnement en het aantal SIM-kaarten:
   </div>
   <div style="display: flex; padding: 10px; border-bottom: 1px solid #eee;">
     <div style="flex: 2;">Onbeperkt bellen en SMS<br>2GB data (pooled)</div>
-    <div style="flex: 1; text-align: right;">€ 15,00</div>
-    <div style="flex: 1; text-align: right;">€ 13,00</div>
     <div style="flex: 1; text-align: right;">€ 16,00</div>
+    <div style="flex: 1; text-align: right;">€ 14,00</div>
+    <div style="flex: 1; text-align: right;">€ 17,50</div>
   </div>
   <div style="display: flex; padding: 10px; border-bottom: 1px solid #eee;">
     <div style="flex: 2;">Onbeperkt bellen en SMS<br>6GB data (pooled)</div>
-    <div style="flex: 1; text-align: right;">€ 19,00</div>
-    <div style="flex: 1; text-align: right;">€ 17,00</div>
     <div style="flex: 1; text-align: right;">€ 20,00</div>
+    <div style="flex: 1; text-align: right;">€ 18,00</div>
+    <div style="flex: 1; text-align: right;">€ 22,00</div>
   </div>
   <div style="display: flex; padding: 10px; border-bottom: 1px solid #eee;">
     <div style="flex: 2;">Onbeperkt bellen en SMS<br>15GB data (pooled)</div>
+    <div style="flex: 1; text-align: right;">€ 22,50</div>
     <div style="flex: 1; text-align: right;">€ 21,00</div>
-    <div style="flex: 1; text-align: right;">€ 19,00</div>
-    <div style="flex: 1; text-align: right;">€ 22,00</div>
+    <div style="flex: 1; text-align: right;">€ 24,00</div>
   </div>
   <div style="display: flex; padding: 10px; border-bottom: 2px solid #ccc;">
     <div style="flex: 2;">Onbeperkt bellen en SMS<br>Onbeperkt data max 10GB p/dag (NON pooled)</div>
-    <div style="flex: 1; text-align: right;">€ 31,00</div>
-    <div style="flex: 1; text-align: right;">€ 30,00</div>
-    <div style="flex: 1; text-align: right;">€ 32,00</div>
+    <div style="flex: 1; text-align: right;">€ 34,00</div>
+    <div style="flex: 1; text-align: right;">€ 32,50</div>
+    <div style="flex: 1; text-align: right;">€ 36,00</div>
   </div>
   <div style="display: flex; padding: 10px; border-bottom: 1px solid #eee; color: #555;">
     <div style="flex: 2;">Eenmalige aansluitkosten <br>(per SIM)</div>
