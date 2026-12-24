@@ -40,6 +40,10 @@ Vul het formulier in, controleer de bevestigingsmail en stuur een reply, met akk
 
 {{</ form/fieldset >}}
 
+{{< form/fieldset "eSIM levering" >}}
+{{< form/email "Emailadres(sen) van de gebruikers, waar we de eSIM QR-codes naar toesturen" >}}
+{{</ form/fieldset >}}
+
 {{< form/fieldset "Verzendadres voor fysieke SIM-kaart" >}}
 
 {{< form/input "Straat" >}}
