@@ -73,7 +73,7 @@ Telefoonummer
 
 {{< layout/column3 >}}
 
-€ 2,00 excl. BTW
+€ 2,50 excl. BTW
 
 {{</ layout/column3 >}}
 
