@@ -86,8 +86,8 @@ security:
     required: false
   - name: Beveiligd bellen (SRTP)
     value: 1
-    price_monthly: 2
-    price_onetime: 
+    price_monthly: 2.5
+    price_onetime: 7.5
     required: false
 options:
   title: Breid uit met extra's
@@ -98,23 +98,23 @@ options:
     description: Heb je veel inkomend telefonieverkeer en wil je elke beller beantwoorden?
     min: 0
     max: 999
-    price_monthly: 4
-    price_onetime: 5
+    price_monthly: 5
+    price_onetime: 7.5
     required: false
   - name: Keuzemenu
     description: Begeleid de beller meteen naar de juiste persoon en/of afdeling?
     min: 0
     max: 999
-    price_monthly: 4
-    price_onetime: 5
+    price_monthly: 5
+    price_onetime: 7.5
     required: false
   - name: Faxbox
     description: Wil je met één van je nummers faxen ontvangen en versturen? Kies
       dan voor een faxbox!
     min: 0
     max: 999
-    price_monthly: 4
-    price_onetime: 5
+    price_monthly: 5
+    price_onetime: 7.5
     required: false
 callrecording:
   title: Gesprekken opnemen
@@ -124,21 +124,21 @@ callrecording:
   - name: Bewaartijd 30 dagen
     min: 0
     max: 999
-    price_monthly: 5
-    price_onetime: 5
+    price_monthly: 5.5
+    price_onetime: 7.5
     required: false
   - name: AI Gesprekssamenvatting
     min: 0
     max: 999
     price_monthly: 10
-    price_onetime: 15
+    price_onetime: 7.5
     required: false
 crm:
 - name: Gebruikers CRM-koppeling
   description: 'Benieuwd wat de koppeling jou kan besparen?<br><b style="cursor: pointer; color: #0000cc;" onclick="showSavingCalc(true)">Klik hier!</b>'
   min: 0
   max: 999
-  price_monthly: 5
+  price_monthly: 6
   price_onetime: 0
   required: false
 
