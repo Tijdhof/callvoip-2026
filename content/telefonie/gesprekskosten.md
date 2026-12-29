@@ -59,7 +59,7 @@ Hier vindt u een overzicht van de gesprekskosten van Callvoip. Bij Callvoip beta
 
 {{< layout/column3 >}}
 
-€ 0,0650
+€ 0,07
 
 {{</ layout/column3 >}}
 
@@ -81,7 +81,7 @@ Hier vindt u een overzicht van de gesprekskosten van Callvoip. Bij Callvoip beta
 
 {{< layout/column3 >}}
 
-€ 0,0195
+€ 0,0202
 
 {{</ layout/column3 >}}
 
@@ -103,7 +103,7 @@ Hier vindt u een overzicht van de gesprekskosten van Callvoip. Bij Callvoip beta
 
 {{< layout/column3 >}}
 
-€ 0,0790
+€ 0,0817
 
 {{</ layout/column3 >}}
 
