@@ -214,12 +214,6 @@ usps:
     content: Integreer Callvoip met CRM-systemen als Afas, Exact en meer.
     icon: ''
     iconimage: ''
-  - image: "/v1566559951/crmlookup-icon_ga7dwq.png"
-    title: CRM Lookup
-    link: "/crmlookup"
-    content: De zoekactie in jouw CRM volledig automatiseren!
-    icon: ''
-    iconimage: ''
   - image: "/v1566559951/SRTP_etulom.png"
     title: SRTP beveiliging
     link: "/telefonie/functionaliteiten/versleutelde-telefoongesprekken/"
