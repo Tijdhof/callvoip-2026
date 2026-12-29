@@ -471,7 +471,7 @@ document.addEventListener(
         .getElementById("calculator")
         .querySelectorAll("input,select");
 
-      const aiInput = document.getElementById("ai-gesprekssamenvatting");
+      const aiInput = document.getElementById("ai-notulist");
       const bewaartijdInput = document.getElementById("bewaartijd-30-dagen");
 
       if (aiInput && bewaartijdInput) {
