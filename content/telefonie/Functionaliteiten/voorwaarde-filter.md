@@ -34,7 +34,7 @@ blocks:
   image_position: center
 prijzen:
 - title: Voorwaarden
-  content: 'Deze functionaliteit is onderdeel van het basispakket (waar u €7,50 excl. BTW voor betaalt)'
+  content: 'Deze functionaliteit is onderdeel van het basispakket (waar u €10,- excl. BTW voor betaalt)'
   button:
     title: Bereken je kosten
     link: "/calculator/"
