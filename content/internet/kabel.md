@@ -45,7 +45,7 @@ prijzen:
 - title: Kabelinternet 200-om-40
   content: 'Snel en betrouwbaar zakelijk internet tot wel 200 Mbit/s. '
   button:
-    title: Vraag ZIGGO Zakelijk internet aan
+    title: Vraag zakelijk Kabelinternet aan
     link: https://www.callvoip.nl/aanvragen/ziggo-internet/
   tarieven:
     title: Kabelinternet 200-om-40 Mbit/s
@@ -59,7 +59,7 @@ prijzen:
 - title: Kabelinternet 600-om-60
   content: 'Nog sneller en betrouwbaar zakelijk internet tot 600 Mbit/s. '
   button:
-    title: Vraag ZIGGO Zakelijk internet aan
+    title: Vraag zakelijk Kabelinternet aan
     link: https://www.callvoip.nl/aanvragen/ziggo-internet/
   tarieven:
     title: Kabelinternet 600-om-60 Mbit/s
@@ -73,7 +73,7 @@ prijzen:
 - title: Kabelinternet 1GB-om-100
   content: 'Supernsel en betrouwbaar zakelijk internet tot 1 Gbit/s. '
   button:
-    title: Vraag ZIGGO Zakelijk internet aan
+    title: Vraag zakelijk Kabelinternet aan
     link: https://www.callvoip.nl/aanvragen/ziggo-internet/
   tarieven:
     title: Kabelinternet 1Gb-om-100 Mbit/s
