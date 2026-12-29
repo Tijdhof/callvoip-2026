@@ -93,4 +93,4 @@ document.querySelector('[name="aanvragen-voipcti-extra-user"]').addEventListener
 {{< form/button "Verstuur formulier" >}}
 
 {{</ form >}}
-<img src="https://res.cloudinary.com/callvoip/image/upload/v1750682066/kostenoverzicht_aksd2v.png">
+<img src="https://res.cloudinary.com/callvoip/image/upload/v1798537560/crm-extragebruiker_d9unq7.png">
