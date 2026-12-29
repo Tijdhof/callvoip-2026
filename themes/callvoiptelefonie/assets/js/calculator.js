@@ -474,29 +474,50 @@ document.addEventListener(
       const aiInput = document.getElementById("ai-notulist");
       const bewaartijdInput = document.getElementById("bewaartijd-30-dagen");
 
-      if (aiInput && bewaartijdInput) {
-        aiInput.addEventListener("input", function() {
-          const aiValue = parseInt(this.value) || 0;
-          const bewaartijdValue = parseInt(bewaartijdInput.value) || 0;
+if (aiInput && bewaartijdInput) {
+  // Maak de melding één keer aan en plaats deze onder het AI Notulist veld
+  const warningMsg = document.createElement("p");
+  warningMsg.id = "ai-notulist-warning";
+  warningMsg.className = "text-red-600 text-sm mt-1 hidden"; // Tailwind classes (pas evt. aan naar je eigen CSS)
+  warningMsg.textContent = "Let op: voor de AI Notulist is minimaal 30 dagen bewaartijd nodig.";
+  aiInput.insertAdjacentElement("afterend", warningMsg);
 
-          if (aiValue > 0) {
-            this.value = bewaartijdValue;
-            renderRows();
-            renderTotals();
-          }
-        });
+  aiInput.addEventListener("input", function () {
+    const aiValue = parseInt(this.value) || 0;
+    const bewaartijdValue = parseInt(bewaartijdInput.value) || 0;
 
-        bewaartijdInput.addEventListener("input", function() {
-          const aiValue = parseInt(aiInput.value) || 0;
-          const bewaartijdValue = parseInt(this.value) || 0;
-
-          if (aiValue > 0) {
-            aiInput.value = bewaartijdValue;
-            renderRows();
-            renderTotals();
-          }
-        });
+    if (aiValue > 0 && bewaartijdValue === 0) {
+      // Toon melding en zet waarde terug naar 0
+      warningMsg.classList.remove("hidden");
+      this.value = 0;
+    } else {
+      // Verberg melding en synchroniseer waarde
+      warningMsg.classList.add("hidden");
+      if (aiValue > 0) {
+        this.value = bewaartijdValue;
       }
+    }
+
+    renderRows();
+    renderTotals();
+  });
+
+  bewaartijdInput.addEventListener("input", function () {
+    const aiValue = parseInt(aiInput.value) || 0;
+    const bewaartijdValue = parseInt(this.value) || 0;
+
+    // Zodra bewaartijd > 0 is, is de waarschuwing niet meer nodig
+    if (bewaartijdValue > 0) {
+      warningMsg.classList.add("hidden");
+    }
+
+    if (aiValue > 0) {
+      aiInput.value = bewaartijdValue;
+      renderRows();
+      renderTotals();
+    }
+  });
+}
 
       for (let field of fields) {
         field.addEventListener("input", function () {
