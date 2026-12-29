@@ -51,9 +51,9 @@ prijzen:
     footer: Prijzen zijn excl. BTW
     items:
     - title: Eenmalig
-      price: 5,-
+      price: 7.50
     - title: Maandelijks
-      price: 4,-
+      price: 5,-
 images: []
 hideinsearch: false
 hideingoogle: false
