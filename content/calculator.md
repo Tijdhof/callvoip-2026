@@ -13,36 +13,36 @@ basic:
   description: De Callvoip online telefooncentrale
   min: 1
   max: 1
-  price_monthly: 7.5
+  price_monthly: 10
   price_onetime: 15
   required: true
 - name: Telefoonnummer
   description: Aantal telefoon- en faxnummers
   min: 0
   max: 999
-  price_monthly: 2
+  price_monthly: 2.5
   price_onetime: 15
   required: true
 - name: Toestelaccounts
   description: Aantal vaste toestellen (bureau of draadloos)
   min: 0
   max: 999
-  price_monthly: 4
-  price_onetime: 5
+  price_monthly: 5
+  price_onetime: 7.5
   required: false
 - name: Bellen via de computer
   description: Aantal gebruikers dat via de computer belt
   min: 0
   max: 999
-  price_monthly: 4
-  price_onetime: 5
+  price_monthly: 5
+  price_onetime: 7.5
   required: false
 - name: Bellen met de smartphone (VaMo, app)
   description: Aantal gebruikers dat via de smartphone app belt
   min: 0
   max: 999
-  price_monthly: 4
-  price_onetime: 5
+  price_monthly: 5
+  price_onetime: 7.5
   required: false
 - name: Bellen met de smartphone (VaMo, SIM-kaart)
   description: Aantal gebruikers dat met een SIM-kaart belt
