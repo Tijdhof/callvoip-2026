@@ -48,7 +48,7 @@ basic:
   description: Aantal gebruikers dat met een SIM-kaart belt
   min: 0
   max: 999
-  price_monthly: 29
+  price_monthly: 25
   price_onetime: 25
   required: false
 callminutes:
