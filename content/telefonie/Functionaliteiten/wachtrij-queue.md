@@ -33,9 +33,9 @@ prijzen:
     title: Wat zijn de kosten?
     items:
     - title: Maandelijks
-      price: '4.00'
-    - title: Eenmalig
       price: '5.00'
+    - title: Eenmalig
+      price: '7.50'
 images: []
 hideinsearch: false
 hideingoogle: false
