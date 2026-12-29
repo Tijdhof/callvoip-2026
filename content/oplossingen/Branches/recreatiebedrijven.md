@@ -74,7 +74,7 @@ bgimg:
 
 bottom:
 - title1: ''
-content1: <h2 class="text-3xl lg:text-4xl font-medium mb-4 md:mb-6 leading-tight">Wat kost het?</h2>
+  content1: <h2 class="text-3xl lg:text-4xl font-medium mb-4 md:mb-6 leading-tight">Wat kost het?</h2>
     <p class="text-sm">Wij houden het graag helder. Geen ingewikkelde bundels, maar een overzichtelijk model dat meegroeit met jouw kantoor. Al vanaf €43,50 per maand ben je professioneel bereikbaar met Callvoip.</p>
     <p class="text-sm">Hieronder vind je een indicatie van een veelvoorkomende opzet bij een park of restaurant</p>
     <div class="bg-grey-lightest rounded-lg shadow"> <div class="uppercase
