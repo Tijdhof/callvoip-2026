@@ -13,7 +13,7 @@ Maak je al gebruik van <a href="https://www.callvoip.nl/aanvragen/voip-cti/ "tar
 <br>
 <b>Kosten: </b><br>
 AI Notulist: 10,- per gebruiker per maand (eenmalig 15,- ex BTW)<br>
-Gespreksopname: 5.50 per gebruiker per maand (eenmalig 5,- ex BTW)<br>
+Gespreksopname: 5.50 per gebruiker per maand (eenmalig 7.50 ex BTW)<br>
 <u>Samen</u> 15.50 ex BTW per gebruiker per maand</b><br>
 <br>
 <b>Om aan te vragen: </b><br>
