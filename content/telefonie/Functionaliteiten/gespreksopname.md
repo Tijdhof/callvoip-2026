@@ -33,9 +33,9 @@ prijzen:
     title: 30 DAGEN BEWAREN
     items:
     - title: p/mnd per gebruiker
-      price: '5.00'
+      price: '5.50'
     - title: Eenmalig
-      price: '5.00'
+      price: '7.50'
 - title: Gespreksopname 180 dagen
   content: 'Wordt berekend op het aantal gebruikers en op basis van de ingestelde bewaarperiode.<br>Incl. bulk download.'
   button:
@@ -45,9 +45,9 @@ prijzen:
     title: 180 DAGEN BEWAREN
     items:
     - title: p/mnd per gebruiker
-      price: '10.00'
+      price: '11.00'
     - title: Eenmalig
-      price: '5.00'
+      price: '7.50'
 - title: Gespreksopname 365 dagen
   content: 'Wordt berekend op het aantal gebruikers en op basis van de ingestelde bewaarperiode.<br>Incl. bulk download.'
   button:
@@ -57,9 +57,9 @@ prijzen:
     title: 365 DAGEN BEWAREN
     items:
     - title: p/mnd per gebruiker
-      price: '12.50'
+      price: '14'
     - title: Eenmalig
-      price: '5.00'
+      price: '7.50'
 images: []
 hideinsearch: false
 hideingoogle: false
