@@ -106,11 +106,11 @@ prijzen:
     footer: Prijzen zijn excl. BTW
     items:
     - title: Basis Abonnement
-      price: 7.5
+      price: 10
     - title: Telefoonnummer (1x)
-      price: 2.0
+      price: 2.5
     - title: Toestelaccount (1x)
-      price: 4.0
+      price: 5.0
 - title: MKB
   content: 10 medewerkers met allemaal een eigen telefoonnummer en toestel. 5 medewerkers
     moeten ook mobiel kunnen uitbellen met het zakelijke nummer. Verder is de wens
@@ -123,15 +123,15 @@ prijzen:
     footer: Prijzen zijn excl. BTW
     items:
     - title: Basis Abonnement
-      price: 7.5
+      price: 10
     - title: Telefoonnummer (10x)
-      price: 20.0
+      price: 25.0
     - title: Toestelaccount (10x)
-      price: 40.0
+      price: 50.0
     - title: Qaller (5x)
-      price: 20.0
+      price: 25.0
     - title: Keuzemenu (1x)
-      price: 4.0
+      price: 5.0
 - title: Eigen telefooncentrale
   content: 'Beheer van eigen telefooncentrale via onze trunkoplossing met 10 gesprekskanalen.
     Allemaal bereikbaar onder één nummer. '
@@ -145,7 +145,7 @@ prijzen:
     - title: Basis Trunk
       price: 10.0
     - title: Telefoonnummer
-      price: 2.0
+      price: 2.5
     - title: Extra kanalen (6x)
       price: 15.0
 description: Ontdek de volgende fase in hosted voip. Slim bereikbaar vanuit de cloud,
