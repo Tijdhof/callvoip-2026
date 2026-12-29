@@ -62,12 +62,12 @@ callminutes:
     required: false
   - name: Belminuten 500
     value: 1
-    price_monthly: 10
+    price_monthly: 12
     price_onetime: 
     required: false
   - name: Belminuten 1500
     value: 1
-    price_monthly: 12.5
+    price_monthly: 14
     price_onetime: 
     required: false
   - name: Belminuten 5000
