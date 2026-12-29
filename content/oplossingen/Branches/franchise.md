@@ -80,14 +80,14 @@ bgimg:
 bottom:
 - title1: ''
   content1: <h2 class="text-3xl lg:text-4xl font-medium mb-4 md:mb-6 leading-tight">Wat kost het?</h2>
-    <p class="text-sm">We houden het graag duidelijk. Geen ingewikkelde pakketten, maar een overzichtelijk model dat meegroeit met je bedrijf. Al vanaf €34,50 per maand ben je professioneel bereikbaar met Callvoip.</p>
+    <p class="text-sm">We houden het graag duidelijk. Geen ingewikkelde pakketten, maar een overzichtelijk model dat meegroeit met je bedrijf. Al vanaf €43,50 per maand ben je professioneel bereikbaar met Callvoip.</p>
     <p class="text-sm">Hieronder vind je een indicatie van een veelvoorkomende opzet bij een van de locaties.</p>
     <div class="bg-grey-lightest rounded-lg shadow"> <div class="uppercase
     px-6 py-4 font-medium opacity-75  border-b border-grey-light mb-4"> Indicatie
     kostenoverzicht per bedrijf per maand </div> <div class="px-6 clearfix"> <div
     class="flex justify-between clearfix items-end"> <span class="text-base md:text-lg
     font-medium opacity-50 flex-1">1x Hosted telefooncentrale in de cloud</span> <span
-    class="text-lg md:text-2xl font-medium opacity-75">€7,50</span> </div> <div class="flex
+    class="text-lg md:text-2xl font-medium opacity-75">€10,-</span> </div> <div class="flex
     justify-between clearfix items-end"> <span class="text-base md:text font-medium
     opacity-50 flex-1" style="margin-left:20px">- Zelf meldteksten inspreken en plaatsen</span>
     <span class="text-lg md:text font-medium opacity-75">Inclusief</span> </div> <div
@@ -102,24 +102,24 @@ bottom:
     Afstandsbediening op de smartphone</span> <span class="text-lg md:text font-medium
     opacity-75">Inclusief</span> </div> <div class="flex justify-between mb-3 clearfix
     items-end"> <span class="text-base md:text-lg font-medium opacity-50 flex-1">1x
-    Telefoonnummer</span> <span class="text-lg md:text-2xl font-medium opacity-75">€2,-</span>
+    Telefoonnummer</span> <span class="text-lg md:text-2xl font-medium opacity-75">€2,50</span>
     </div> <div class="flex justify-between mb-3 clearfix items-end"> <span class="text-base
     md:text-lg font-medium opacity-50 flex-1">3x Gebruikersaccount telefonie (toestel,
-    PC of smartphone)</span> <span class="text-lg md:text-2xl font-medium opacity-75">€12,-</span>
+    PC of smartphone)</span> <span class="text-lg md:text-2xl font-medium opacity-75">€15,-</span>
     </div> <div class="flex justify-between mb-3 clearfix items-end"> <span class="text-base
     md:text-lg font-medium opacity-50 flex-1">1x Wachtrij</span> <span class="text-lg
-    md:text-2xl font-medium opacity-75">€4,-</span> </div> <div class="flex justify-between
+    md:text-2xl font-medium opacity-75">€5,-</span> </div> <div class="flex justify-between
     mb-3 clearfix items-end"> <span class="text-base md:text-lg font-medium opacity-50
-    flex-1">1x Keuzemenu</span> <span class="text-lg md:text-2xl font-medium opacity-75">€4,-</span>
+    flex-1">1x Keuzemenu</span> <span class="text-lg md:text-2xl font-medium opacity-75">€5,-</span>
     </div> <div class="flex justify-between mb-3 clearfix items-end"> <span class="text-base
     md:text-lg font-medium opacity-50 flex-1">1x Koppeling met een retailer CRM
-    per gebruiker</span> <span class="text-lg md:text-2xl font-medium opacity-75">€5,-</span>
+    per gebruiker</span> <span class="text-lg md:text-2xl font-medium opacity-75">€6,-</span>
     </div> <div class="flex justify-between mb-3 clearfix items-end"> <span class="text-base
     md:text-lg font-medium opacity-75 flex-1">Voor de gehele organisatie</span> <span class="text-lg md:text-2xl
-    font-medium opacity-75">€34,50</span> </div> 
+    font-medium opacity-75">€43,50</span> </div> 
     <div class="flex justify-between mb-3 clearfix items-end"> <span class="text-base
     md:text-lg font-medium opacity-75 flex-1">Per gebruiker</span> <span class="text-lg md:text-2xl
-    font-medium opacity-75">€11,50</span> </div>
+    font-medium opacity-75">€14,50</span> </div>
     </div> <div class="text-right px-6
     text-sm pb-6 italic"> Prijzen per maand,  excl. belkosten en excl. BTW </div>
     </div><br><br><a href="/calculator/" class="button">Bereken je eigen kosten</a>
