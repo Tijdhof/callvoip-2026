@@ -49,7 +49,7 @@ prijzen:
       footer: Prijzen zijn excl. BTW
       items:
         - title: Maandelijks
-          price: 29
+          price: 25
         - title: Eenmalig
           price: 25
   - content: Onbeperkt bellen in EU + 2GB data
@@ -61,7 +61,7 @@ prijzen:
       footer: Prijzen zijn excl. BTW
       items:
         - title: Maandelijks
-          price: 39
+          price: 29
         - title: Eenmalig
           price: 25
     title: 2 GB data
@@ -72,7 +72,7 @@ prijzen:
       footer: Prijzen zijn excl. BTW
       items:
         - title: Maandelijks
-          price: 45
+          price: 35
         - title: Eenmalig
           price: 25
     button:
@@ -88,7 +88,23 @@ prijzen:
       footer: Prijzen zijn excl. BTW
       items:
         - title: Maandelijks
-          price: 49
+          price: 39
+        - title: Eenmalig
+          price: 25
+    button:
+      title: Nu aanvragen
+      link: "/aanvragen/vamos/"
+  - title: 15 GB data
+    content: Onbeperkt bellen in EU + 15GB data
+    button:
+      title: Nu aanvragen
+      link: "/aanvragen/vamos/"
+    tarieven:
+      title: Per SIM-kaart
+      footer: Prijzen zijn excl. BTW
+      items:
+        - title: Maandelijks
+          price: 45
         - title: Eenmalig
           price: 25
 images: []
