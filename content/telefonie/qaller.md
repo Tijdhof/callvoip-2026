@@ -86,9 +86,9 @@ prijzen:
     footer: Prijzen zijn excl. BTW
     items:
     - title: Eenmalig
-      price: '5.00'
-    - title: Maandelijks
       price: '7.50'
+    - title: Maandelijks
+      price: '5.00'
   button:
     title: Bereken het zelf
     link: "/calculator/"
