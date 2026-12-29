@@ -88,7 +88,7 @@ prijzen:
     - title: Eenmalig
       price: '5.00'
     - title: Maandelijks
-      price: '4.00'
+      price: '7.50'
   button:
     title: Bereken het zelf
     link: "/calculator/"
