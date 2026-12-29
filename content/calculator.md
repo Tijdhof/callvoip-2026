@@ -127,7 +127,7 @@ callrecording:
     price_monthly: 5.5
     price_onetime: 7.5
     required: false
-  - name: AI Gesprekssamenvatting
+  - name: AI Notulist
     min: 0
     max: 999
     price_monthly: 10
