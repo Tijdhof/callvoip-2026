@@ -1,5 +1,5 @@
 ---
-title: MS Teams koppeling
+title: Callvoip MS Teams koppeling
 url: "/aanvragen/ms-teams/"
 
 ---
@@ -31,7 +31,7 @@ Vul het formulier in, controleer de bevestigingsmail en stuur een reply, met akk
 
 {{</ form/fieldset >}}
 
-{{< form/fieldset "Aanvraag Callvoip MS Teams" >}}
+{{< form/fieldset "Aanvraag Callvoip MS Teams koppeling" >}}
 
 {{< form/select "Aantal gebruikers" >}}
 
@@ -91,17 +91,17 @@ Eenmalig
 
 {{< layout/column3 >}}
 
-Per gebruiker incl. Phone App {{</ layout/column3 >}}
+Per user incl. Phone App {{</ layout/column3 >}}
 
 {{< layout/column3 >}}
 
-€ 7,50 excl. BTW
+€ 10,00 excl. BTW
 
 {{</ layout/column3 >}}
 
 {{< layout/column3 >}}
 
-€ 15,00 excl. BTW
+€ 25,00 excl. BTW
 
 {{</ layout/column3 >}}
 
