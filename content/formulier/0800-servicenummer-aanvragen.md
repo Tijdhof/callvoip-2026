@@ -104,7 +104,7 @@ Eenmalig
 
 {{< layout/column3 >}}
 
-€ 12,50 excl. BTW
+€ 35,00 excl. BTW
 
 {{</ layout/column3 >}}
 
