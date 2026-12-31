@@ -60,13 +60,13 @@ Wij importeren uw telefoonboek in Click-to-Dial, doorlooptijd in ca 1 week.<br>
 
 {{< layout/column3 >}}
 
-Maandelijks
+**Maandelijks**
 
 {{</ layout/column3 >}}
 
 {{< layout/column3 >}}
 
-Eenmalig
+**Eenmalig**
 
 {{</ layout/column3 >}}
 
