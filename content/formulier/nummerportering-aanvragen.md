@@ -73,13 +73,13 @@ _Wij hebben een kopie van uw telefoonnota nodig om de telefoonnummers te portere
 
 {{< layout/column3 >}}
 
-Maandelijks
+**Maandelijks**
 
 {{</ layout/column3 >}}
 
 {{< layout/column3 >}}
 
-Eenmalig
+**Eenmalig**
 
 {{</ layout/column3 >}}
 
