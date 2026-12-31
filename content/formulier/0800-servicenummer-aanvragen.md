@@ -117,7 +117,6 @@ Eenmalig
 {{</ layout/columns >}}<br>
 
 **Let op**: <br>
-
 servicenummers hebben een **initiële looptijd van een jaar** (dit in tegenstelling tot de reguliere Nederlandse nummers die ook binnen het eerste jaar een opzegtermijn van één maand hebben).
 
 {{</ form >}}
