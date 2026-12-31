@@ -1,5 +1,5 @@
 ---
-title: Ziggo Verbinding aanvragen
+title: Callvoip Kabelinternetverbinding aanvragen
 url: "/aanvragen/ziggo-internet/"
 hideinsearch: false
 hideingoogle: false
@@ -32,7 +32,7 @@ Vul het formulier in, controleer de bevestigingsmail en stuur een reply, met akk
 
 {{< form/fieldset "Aansluitadres" >}}
 
-{{< form/input "Aansluitadres (Straat en huisnummer)" required >}}
+{{< form/input "Aansluitadres (straat en huisnummer)" required >}}
 
 {{< form/input "Postcode" required >}}
 
@@ -66,10 +66,10 @@ Vul het formulier in, controleer de bevestigingsmail en stuur een reply, met akk
 {{</ form/select >}}
 
 {{< form/radiogroup "De eenmalige aan- en afsluitkosten voor een verbinding bedragen € 50,-" "inline" required >}} 
-{{< form/radio "Ik ga akkoord met de eenmalige kosten (50,- ex BTW)" "De eenmalige kosten van een Ziggo verbinding bedragen 50,- ex BTW" >}} 
+{{< form/radio "Ik ga akkoord met de eenmalige aan- en afsluitkosten, beide 50,- ex BTW)" "Ik ga akkoord met de eenmalige aan- en afsluitkosten, beide 50,- ex BTW" >}} 
 {{</ form/radiogroup >}}
 
-Er komt kosteloos een monteur om de verbinding aan te sluiten, wij berichten je over de datum en tijd. De benodigde apparatuur wordt in bruikleen meegeleverd. Achter deze apparatuur kun je je eigen router aansluiten.
+Er komt kosteloos een monteur om de verbinding aan te sluiten. Wij informeren je over de datum en tijd. De benodigde apparatuur wordt in bruikleen meegeleverd. Achter deze apparatuur plaats je dan je eigen router.
 
 {{< form/radiogroup "Wil je advies over de aanschaf van een router?" "inline" >}} 
 {{< form/radio "Ja" "Ja, ik wil een router of meer informatie hierover" >}} 
