@@ -1,5 +1,5 @@
 ---
-title: Importeren telefoonboek Click-to-Dial aanvragen
+title: Click-to-Dial telefoonboek importeren
 url: "/aanvragen/importeren-telefoonboek-c2d/"
 
 ---
