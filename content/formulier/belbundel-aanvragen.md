@@ -40,7 +40,7 @@ Vul het formulier in, controleer de bevestigingsmail en stuur een reply, met akk
 
 <br><br>
 
-U kunt kiezen uit drie verschillende belbundels, afhankelijk van het aantal belminuten dat u nodig heeft. Onderstaande prijzen komen bovenop de gebruikelijke kosten van uw toestelaccount (€4,- per maand). U neemt een belbundel af voor alle toestelaccounts die op de centrale staan, het is niet mogelijk om een selectie te maken van toestellen die de belbundel krijgen. U betaalt dus per toestelaccount (die op de centrale staat) onderstaande belbundelprijs.
+U kunt kiezen uit drie verschillende belbundels, afhankelijk van het aantal belminuten dat u nodig heeft. Onderstaande prijzen komen bovenop de gebruikelijke kosten van uw toestelaccount (€5,- per maand). U neemt een belbundel af voor alle toestelaccounts die op de centrale staan, het is niet mogelijk om een selectie te maken van toestellen die de belbundel krijgen. U betaalt dus per toestelaccount (die op de centrale staat) onderstaande belbundelprijs.
 
 <br>
 
@@ -54,13 +54,13 @@ U kunt kiezen uit drie verschillende belbundels, afhankelijk van het aantal belm
 
 {{< layout/column3 >}}
 
-Maandelijks
+**Maandelijks**
 
 {{</ layout/column3 >}}
 
 {{< layout/column3 >}}
 
-Eenmalig
+**Eenmalig**
 
 {{</ layout/column3 >}}
 
@@ -75,7 +75,7 @@ Eenmalig
 
 {{< layout/column3 >}}
 
-€ 10,00 excl. BTW
+€ 12,50 excl. BTW
 
 {{</ layout/column3 >}}
 
@@ -97,7 +97,7 @@ Eenmalig
 
 {{< layout/column3 >}}
 
-€ 12,50 excl. BTW
+€ 15,00 excl. BTW
 
 {{</ layout/column3 >}}
 
@@ -139,9 +139,7 @@ Gesprekken naar betaalde servicenummers vallen buiten de belbundel.<br>
 <br>
 
 **Loyale klanten**
-
 Ook voor loyale klanten zijn de belbundels bestelbaar.
-
-U stapt dan over naar de nieuwe tarieven voor toestelaccounts ad 4,- ex BTW p/mnd en uw Powerfeatures als faxbox, wachtrij, keuzemenu e.d.
+U stapt dan over naar de nieuwe tarieven voor toestelaccounts ad 5,- ex BTW p/mnd en uw Powerfeatures als faxbox, wachtrij, keuzemenu e.d.
 
 {{</ form >}}
