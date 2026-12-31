@@ -50,13 +50,13 @@ _Voor de Conference Service heeft u een apart telefoonnummer nodig dat u alleen 
 
 {{< layout/column3 >}}
 
-Maandelijks
+**Maandelijks**
 
 {{</ layout/column3 >}}
 
 {{< layout/column3 >}}
 
-Eenmalig
+**Eenmalig**
 
 {{</ layout/column3 >}}
 
