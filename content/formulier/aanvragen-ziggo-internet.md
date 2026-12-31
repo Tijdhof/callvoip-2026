@@ -83,4 +83,4 @@ Er komt kosteloos een monteur om de verbinding aan te sluiten. Wij informeren je
 {{< form/button "Verstuur formulier" >}}
 
 {{</ form >}}
-Uw Ziggo internet abonnement heeft initieel de door u gekozen looptijd, en bij geen keuze 1 jaar looptijd, gevolgd door een opzegtermijn van 1 maand.
+Uw Callvoip Kabelinternet-abonnement heeft initieel de door u gekozen looptijd, en bij geen keuze 1 jaar looptijd, gevolgd door een opzegtermijn van 1 maand.
