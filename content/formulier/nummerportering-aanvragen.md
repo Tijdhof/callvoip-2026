@@ -42,7 +42,7 @@ Heeft u een telefoonnummer bij een andere provider en wilt u deze ook naar Callv
 
 {{< form/radio "10-nummerblok" "Soort telefoonnummer" >}}
 
-{{< form/radio "088-nummerblok" "Soort telefoonnummer" >}}
+{{< form/radio "100-/088-nummerblok" "Soort telefoonnummer" >}}
 
 {{</ form/radiogroup >}}
 
@@ -95,7 +95,7 @@ Los telefoonummer
 
 {{< layout/column3 >}}
 
-€ 2,00 excl. BTW
+€ 2,50 excl. BTW
 
 {{</ layout/column3 >}}
 
@@ -133,7 +133,7 @@ Los telefoonummer
 
 {{< layout/column3 >}}
 
-088-nummerblok
+100-/088-nummerblok
 
 {{</ layout/column3 >}}
 
