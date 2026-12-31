@@ -94,9 +94,8 @@ Vul het formulier in, controleer de bevestigingsmail en stuur een reply, met akk
 
 {{< form/button "Verstuur formulier" >}}
 
-<br><br>  
+<br>
 **Let op:**
-
-* Data SIM heeft een opzegtermijn van een kalendermaand (dus: per einde van een hele maand).
+* Een data-SIM heeft een opzegtermijn van een kalendermaand (dus: per einde van een hele maand).
 
 {{</ form >}}
