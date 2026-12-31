@@ -49,13 +49,13 @@ Vul het formulier in, controleer de bevestigingsmail en stuur een reply, met akk
 
 {{< layout/column3 >}}
 
-Maandelijks
+**Maandelijks**
 
 {{</ layout/column3 >}}
 
 {{< layout/column3 >}}
 
-Eenmalig
+**Eenmalig**
 
 {{</ layout/column3 >}}
 
@@ -70,7 +70,7 @@ ServicePlus
 
 {{< layout/column3 >}}
 
-€ 10,00 excl. BTW
+€ 25,00 excl. BTW
 
 {{</ layout/column3 >}}
 
