@@ -72,13 +72,13 @@ document.querySelector('[name="aanvragen-teams-extra-user"]').addEventListener("
 
 {{< layout/column3 >}}
 
-Maandelijks
+**Maandelijks**
 
 {{</ layout/column3 >}}
 
 {{< layout/column3 >}}
 
-Eenmalig
+**Eenmalig**
 
 {{</ layout/column3 >}}
 
@@ -93,13 +93,13 @@ Per gebruiker
 
 {{< layout/column3 >}}
 
-€ 7,50 excl. BTW
+€ 10,00 excl. BTW
 
 {{</ layout/column3 >}}
 
 {{< layout/column3 >}}
 
-€ 15,00 excl. BTW
+€ 25,00 excl. BTW
 
 {{</ layout/column3 >}}
 
