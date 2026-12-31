@@ -334,7 +334,6 @@ Onbeperkt bellen EU + 15GB data
 
 <br><br>  
 **Let op:**
-
 - Vamos heeft een opzegtermijn van een kalendermaand (dus: per einde van een hele maand).
 
 {{</ form >}}
