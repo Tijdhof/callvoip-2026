@@ -89,7 +89,7 @@ Telefoonummer
 
 {{< layout/column3 >}}
 
-Toeslag premium los nummer
+Meerprijs Premium-nummer
 
 {{</ layout/column3 >}}
 
@@ -111,7 +111,7 @@ n.v.t.
 
 {{< layout/column3 >}}
 
-10-blok
+10-nummerblok
 
 {{</ layout/column3 >}}
 
@@ -133,7 +133,7 @@ n.v.t.
 
 {{< layout/column3 >}}
 
-100-blok
+100-nummerblok
 
 {{</ layout/column3 >}}
 
@@ -155,7 +155,7 @@ n.v.t.
 
 {{< layout/column3 >}}
 
-Toeslag premium 10-/100-blok
+Toeslag Premium 10/100-blok
 
 {{</ layout/column3 >}}
 
