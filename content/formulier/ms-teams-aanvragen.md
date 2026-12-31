@@ -91,7 +91,7 @@ Vul het formulier in, controleer de bevestigingsmail en stuur een reply, met akk
 
 {{< layout/column3 >}}
 
-Per user incl. Phone App {{</ layout/column3 >}}
+Per gebruiker {{</ layout/column3 >}}
 
 {{< layout/column3 >}}
 
