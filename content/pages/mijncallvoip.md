@@ -33,12 +33,10 @@ usps:
       link: https://www.callvoip.nl/docs/Callvoip-FTTH-DSL_aanvraagformulier_invul.pdf
     - title: Callvoip FTTH Glasvezel
       link: https://www.callvoip.nl/docs/Callvoip-FTTH-DSL_aanvraagformulier_invul.pdf
-    - title: Callvoip Managed 4G-oplossing
-      link: "/aanvragen/managed-4g/"
-    - title: Callvoip Data-SIM
-      link: "/aanvragen/data-sim/"
     - title: Callvoip Kabelinternet
       link: "/aanvragen/ziggo-internet/"
+    - title: Callvoip Data-SIM
+      link: "/aanvragen/data-sim/"
   - title: <div id="wijzigen">Integratie</div>
     items:
     - title: VAMOS Vast-Mobiel integratie
